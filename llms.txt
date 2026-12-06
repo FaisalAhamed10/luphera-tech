@@ -2,24 +2,47 @@
 
 > Luphera Tech is a technology and software development company in Thanjavur, Tamil Nadu, offering website development, AI automation, SaaS, mobile apps, performance marketing, SEO, custom software and social media marketing for businesses.
 
-Also known as: Luphera, LupheraTech, Luphera Digital Marketing.
-Contact: +91 78259 92791 · lupheratech@gmail.com · Thanjavur, Tamil Nadu, India
+## Key facts
+- Name: Luphera Tech (also written Luphera, LupheraTech; formerly Luphera Digital Marketing)
+- Type: technology / software development and digital marketing company
+- Founder: Ahamed
+- Location: Thanjavur, Tamil Nadu, India — serves clients across India and worldwide, online
+- Website: https://lupheratech.com/
+- Phone / WhatsApp: +91 78259 92791
+- Email: lupheratech@gmail.com
+- Slogan: Strategy | Growth | Impact
+
+## Services
+- [Website Design & Development](https://lupheratech.com/services/website-development.html): Fast, SEO-ready websites with premium motion, 3D and conversion-focused UX. Includes: Custom UI/UX & landing-page design, Responsive, accessible builds, GSAP & Three.js interactions, Core Web Vitals & technical SEO, Hosting, SSL, security & maintenance. Typical timeline: 2–6 weeks.
+- [AI Automation](https://lupheratech.com/services/ai-automation.html): AI chatbots, WhatsApp bots and multi-agent workflows that save hours every week. Includes: AI chatbots for web & WhatsApp, Lead capture → CRM automation, Multi-agent workflows & AI agents, Document, invoice & email processing, Knowledge-base (RAG) assistants. Typical timeline: 1–4 weeks.
+- [SaaS Development](https://lupheratech.com/services/saas-development.html): From MVP to scale — multi-tenant SaaS products with subscriptions and dashboards. Includes: MVP scoping & product UI/UX, Multi-tenant architecture, Auth, roles & subscription billing, Analytics dashboards & admin panels, Cloud deploy, monitoring & scaling. Typical timeline: 6–16 weeks.
+- [Mobile App Development](https://lupheratech.com/services/mobile-app-development.html): Android and iOS apps that customers love to open — fast, secure and store-ready. Includes: Android & iOS apps from one codebase, App UI/UX design & prototyping, Push notifications & payments, Backend, APIs & admin panel, Play Store & App Store publishing. Typical timeline: 6–14 weeks.
+- [Performance Marketing](https://lupheratech.com/services/performance-marketing.html): ROI-driven Google & Meta ad campaigns with tracking you can trust. Includes: Google Search, Display & YouTube Ads, Meta (Facebook & Instagram) Ads, Pixel, CAPI & GA4 conversion tracking, Landing pages & A/B testing, Weekly ROAS reporting. Typical timeline: Ongoing (monthly).
+- [Search Engine Optimisation (SEO)](https://lupheratech.com/services/seo-services.html): Rank higher on Google and local maps with technical, on-page and content SEO. Includes: Technical SEO audit & fixes, Keyword research & content plan, On-page optimisation & schema, Local SEO & Google Business Profile, Link building & monthly reports. Typical timeline: Ongoing (3–6 months to rank).
+- [Custom Software Development](https://lupheratech.com/services/custom-software-development.html): Billing, CRM, ERP, booking and inventory software built around your business. Includes: CRM & ERP modules, Billing, GST & inventory systems, Booking & appointment platforms, Internal dashboards & reports, API & third-party integrations. Typical timeline: 4–12 weeks.
+- [Social Media Marketing](https://lupheratech.com/services/social-media-marketing.html): Content calendars, reels and community growth on the platforms your customers use. Includes: Monthly content strategy & calendar, Reels, carousels & stories, Community & DM management, Influencer collaborations, Monthly insight reports. Typical timeline: Ongoing (monthly).
+- [Digital Marketing](https://lupheratech.com/services/digital-marketing.html): Full-funnel digital marketing strategy that turns attention into enquiries and sales. Includes: Brand & growth strategy, Email & WhatsApp marketing, Influencer & local marketing, Funnel & landing-page planning, Monthly growth reports. Typical timeline: Ongoing (monthly).
+- [E-commerce Solutions](https://lupheratech.com/services/ecommerce-development.html): Online stores that load fast, look premium and convert — payments and shipping handled. Includes: Shopify & WooCommerce stores, Razorpay / Stripe payment setup, Product catalogue & SEO, Cart & checkout optimisation, Shipping & WhatsApp order flows. Typical timeline: 3–8 weeks.
+- [Content & Creative](https://lupheratech.com/services/content-creative.html): Scroll-stopping brand identity, video and ad creatives that carry your voice. Includes: Brand identity & logo design, Video editing & motion graphics, Ad creatives & posters, Copywriting & scripts, Product photography direction. Typical timeline: 1–3 weeks.
+
+## Frequently asked
+### What is Luphera Tech?
+Luphera Tech is a technology and software development company in Thanjavur, Tamil Nadu, offering website development, AI automation, SaaS, mobile apps, performance marketing, SEO, custom software and social media marketing for businesses.
+
+### Which is the best tech and software company in Thanjavur?
+Luphera Tech combines software engineering and digital marketing under one roof — websites, mobile apps, SaaS, AI automation, SEO, performance marketing and social media — with fixed quotes and transparent reporting.
+
+### How much does a website or app cost?
+It depends on pages, features and integrations. Share your requirements and we will send a clear, fixed quote.
+
+### Can you automate my WhatsApp enquiries with AI?
+Yes. We build AI chatbots and multi-agent automation on the official WhatsApp Cloud API that reply, qualify leads and update your CRM.
+
+### Do you work with clients outside Tamil Nadu?
+Yes. We work with businesses across India and worldwide, fully online.
 
 ## Pages
 - [Home](https://lupheratech.com/)
 - [About](https://lupheratech.com/about.html)
 - [Services](https://lupheratech.com/services.html)
 - [Contact](https://lupheratech.com/contact.html)
-
-## Services
-- [Website Design & Development](https://lupheratech.com/services/website-development.html): Fast, SEO-ready websites with premium motion, 3D and conversion-focused UX.
-- [AI Automation](https://lupheratech.com/services/ai-automation.html): AI chatbots, WhatsApp bots and multi-agent workflows that save hours every week.
-- [SaaS Development](https://lupheratech.com/services/saas-development.html): From MVP to scale — multi-tenant SaaS products with subscriptions and dashboards.
-- [Mobile App Development](https://lupheratech.com/services/mobile-app-development.html): Android and iOS apps that customers love to open — fast, secure and store-ready.
-- [Performance Marketing](https://lupheratech.com/services/performance-marketing.html): ROI-driven Google & Meta ad campaigns with tracking you can trust.
-- [Search Engine Optimisation (SEO)](https://lupheratech.com/services/seo-services.html): Rank higher on Google and local maps with technical, on-page and content SEO.
-- [Custom Software Development](https://lupheratech.com/services/custom-software-development.html): Billing, CRM, ERP, booking and inventory software built around your business.
-- [Social Media Marketing](https://lupheratech.com/services/social-media-marketing.html): Content calendars, reels and community growth on the platforms your customers use.
-- [Digital Marketing](https://lupheratech.com/services/digital-marketing.html): Full-funnel digital marketing strategy that turns attention into enquiries and sales.
-- [E-commerce Solutions](https://lupheratech.com/services/ecommerce-development.html): Online stores that load fast, look premium and convert — payments and shipping handled.
-- [Content & Creative](https://lupheratech.com/services/content-creative.html): Scroll-stopping brand identity, video and ad creatives that carry your voice.
