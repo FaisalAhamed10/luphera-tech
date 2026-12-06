@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /build.mjs
+Disallow: /serve.mjs
+
+Sitemap: https://lupheratech.com/sitemap.xml
