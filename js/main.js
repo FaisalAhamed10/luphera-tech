@@ -86,7 +86,7 @@
     gsap.from('.hero .ln, .page-hero h1', { yPercent: 70, opacity: 0, duration: 1.2, stagger: .14, ease: 'expo.out', delay });
     gsap.from('.hero .lead, .hero .cta, .hero .tag3, .hero .eyebrow', { y: 30, opacity: 0, duration: 1, stagger: .1, ease: 'power3.out', delay: delay + .3 });
     ScrollTrigger.config({ ignoreMobileResize: true });   // no jumps when the phone's address bar hides/shows
-    const mobile = innerWidth <= 960, START = mobile ? 'top 92%' : 'top 86%';
+    const mobile = innerWidth <= 960, TOUCH = matchMedia('(pointer: coarse)').matches || mobile, START = mobile ? 'top 92%' : 'top 86%';
     // every reveal is triggered by the element itself, so it plays exactly when you reach it (phone, tablet, desktop)
     $$('.rv').forEach(el => gsap.to(el, { opacity: 1, y: 0, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: START } }));
     const items = '.grid>.card, .ideo-i, .tl-i, .ex-pn:not([hidden]), .svc, .areas span';
@@ -95,13 +95,13 @@
     $$('.head h2, .eng-head h2, .band h2').forEach(h => gsap.from(h, { yPercent: 40, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: h, start: START } }));
     $$('.frame').forEach(f => {
       gsap.fromTo(f, { clipPath: 'inset(100% 0 0 0 round 28px)' }, { clipPath: 'inset(0% 0 0 0 round 28px)', duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: f, start: 'top 85%' } });
-      gsap.fromTo($('img', f), { yPercent: -12 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: f, scrub: true } });
+      if (!TOUCH) gsap.fromTo($('img', f), { yPercent: -12 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: f, scrub: true } });
     });
-    $$('.svc .ph img').forEach(i => gsap.fromTo(i, { scale: 1.25 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: i, start: 'top bottom', end: 'center center', scrub: true } }));
+    if (!TOUCH) $$('.svc .ph img').forEach(i => gsap.fromTo(i, { scale: 1.25 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: i, start: 'top bottom', end: 'center center', scrub: true } }));
     $$('[data-count]').forEach(el => { const o = { v: 0 }, end = +el.dataset.count; gsap.to(o, { v: end, duration: 2, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 90%' }, onUpdate: () => el.textContent = Math.round(o.v) + (el.dataset.suf || '') }); });
     const hs = $('.hs'), tr = $('.hs-track');
-    // pinned sideways gallery on every screen size (scrolling down moves the cards across)
-    if (hs) gsap.to(tr, { x: () => -(tr.scrollWidth - innerWidth + innerWidth * .08), ease: 'none', scrollTrigger: { trigger: hs, start: mobile ? 'top 10%' : 'top top', end: () => '+=' + (tr.scrollWidth - innerWidth * .5), scrub: 1, pin: true, anticipatePin: 1, invalidateOnRefresh: true } });
+    // pinned sideways gallery on mouse/trackpad screens; on touch screens it is a normal swipe carousel (pinning fights the finger)
+    if (hs && !TOUCH) gsap.to(tr, { x: () => -(tr.scrollWidth - innerWidth + innerWidth * .08), ease: 'none', scrollTrigger: { trigger: hs, start: mobile ? 'top 10%' : 'top top', end: () => '+=' + (tr.scrollWidth - innerWidth * .5), scrub: 1, pin: true, anticipatePin: 1, invalidateOnRefresh: true } });
     if ($('.mq')) gsap.to('.mq div', { xPercent: -8, ease: 'none', scrollTrigger: { trigger: '.mq', scrub: true } });
     // how-we-work: progress line draws with scroll and lights up each step
     $$('.tl').forEach(t => {

@@ -4,13 +4,13 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.m
 
 export default function init(canvas) {
   const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
-  const PR = Math.min(devicePixelRatio, 1.75); r.setPixelRatio(PR);
+  const COARSE = matchMedia('(pointer: coarse)').matches, PR = Math.min(devicePixelRatio, COARSE ? 1.25 : 1.75); r.setPixelRatio(PR);
   const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(50, 1, .1, 100);
   cam.position.z = 10;
   const grp = new THREE.Group(); scene.add(grp);
 
   // fibonacci sphere of dots
-  const N = 4200, RAD = 3.3, pos = new Float32Array(N * 3), rnd = new Float32Array(N);
+  const N = COARSE ? 1800 : 4200, RAD = 3.3, pos = new Float32Array(N * 3), rnd = new Float32Array(N);
   for (let i = 0; i < N; i++) {
     const t = Math.acos(1 - 2 * (i + .5) / N), p = Math.PI * (1 + 5 ** .5) * i;
     pos.set([RAD * Math.sin(t) * Math.cos(p), RAD * Math.cos(t), RAD * Math.sin(t) * Math.sin(p)], i * 3); rnd[i] = Math.random();
@@ -90,7 +90,7 @@ export default function init(canvas) {
     inside = !!pick(e); if (inside) U.uMouse.value.copy(hit);
     if (drag) { vy = (e.clientX - lx) * .0009; vx = (e.clientY - ly) * .0009; lx = e.clientX; ly = e.clientY; }
   }, { passive: true });
-  canvas.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; ly = e.clientY; if (pick(e)) { U.uRipO.value.copy(hit); U.uRipT.value = 0; } });
+  canvas.addEventListener('pointerdown', e => { drag = e.pointerType !== 'touch'; lx = e.clientX; ly = e.clientY; if (pick(e)) { U.uRipO.value.copy(hit); U.uRipT.value = 0; } });
   addEventListener('pointerup', () => drag = false);
 
   let run = true, raf, last = performance.now();

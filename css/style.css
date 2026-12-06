@@ -1,7 +1,7 @@
 :root{--bg:#07070b;--bg2:#0d0d14;--card:rgba(255,255,255,.03);--line:rgba(255,255,255,.09);--txt:#f5f2ff;--mut:#a3a3b2;--p:#7c3aed;--p2:#a78bfa;--m:#e879f9;--grad:linear-gradient(110deg,#7c3aed,#a855f7 45%,#e879f9);--glow:0 0 50px rgba(124,58,237,.35);--r:20px;--f:'Plus Jakarta Sans',system-ui,sans-serif;--h:'Bricolage Grotesque','Plus Jakarta Sans',sans-serif;--d:'Michroma',sans-serif}
 [data-theme=light]{--bg:#ffffff;--bg2:#f7f7f9;--card:#ffffff;--line:rgba(20,13,36,.09);--txt:#140d24;--mut:#5b5373;--p2:#7c3aed;--glow:0 12px 40px rgba(124,58,237,.18)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:auto}
 body{font-family:var(--f);background:var(--bg);color:var(--txt);line-height:1.7;overflow-x:hidden;transition:background .4s,color .4s;-webkit-font-smoothing:antialiased}
 body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 50% at 10% 0%,rgba(124,58,237,.12),transparent 70%),radial-gradient(40% 40% at 95% 25%,rgba(232,121,249,.05),transparent 70%),radial-gradient(50% 50% at 50% 110%,rgba(91,33,182,.08),transparent 70%)}
 [data-theme=light] body:before{display:none}
@@ -397,3 +397,12 @@ section{padding:76px 0}.page-hero{padding:128px 0 48px}.head{margin-bottom:32px;
 .modal-x:hover{transform:rotate(90deg);background:var(--grad);color:#fff;border-color:transparent}.modal-x svg{width:18px;height:18px}
 @media(max-width:760px){.modal{padding:0;place-items:end center}.modal-card{grid-template-columns:1fr;border-radius:24px 24px 0 0;max-height:92svh;transform:translateY(100%)}.modal.on .modal-card{transform:none}
 .modal-side{padding:26px 22px 8px;border:0;background:transparent}.modal-side .tick,.modal-c{display:none}.modal-side img{width:44px;height:44px}.modal form{padding:14px 22px 26px}}
+/* ===== mobile/touch scroll fixes ===== */
+html,body{overscroll-behavior-y:none}
+
+.touch .hs-track{width:auto;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-right:4vw;scrollbar-width:none;transform:none!important}
+.touch .hs-track::-webkit-scrollbar{display:none}
+.touch .hs-item{scroll-snap-align:start}
+.touch .frame img{height:100%}
+@media(max-width:960px){.card,.btn,form,.dash,.ex-pn,.hdr:before{backdrop-filter:none!important}.hdr:before{background:color-mix(in srgb,var(--bg) 94%,transparent)}[data-theme=light] .hdr:before{background:rgba(255,255,255,.96)}}
+.ed-code,.ex-tabs,.hs-track{touch-action:pan-x pan-y}
