@@ -407,3 +407,7 @@ html,body{overscroll-behavior-y:none}
 @media(max-width:960px){.card,.btn,form,.dash,.ex-pn,.hdr:before{backdrop-filter:none!important}.hdr:before{background:color-mix(in srgb,var(--bg) 94%,transparent)}[data-theme=light] .hdr:before{background:rgba(255,255,255,.96)}}
 .ed-code,.ex-tabs,.hs-track{touch-action:pan-x pan-y}
 .founder .lead{margin:18px auto 28px}.founder .cta{justify-content:center}.founder-r{font-weight:700;color:var(--p2);margin-top:12px;letter-spacing:.04em}.founder{scroll-margin-top:60px}
+.soc{display:flex;gap:10px;margin-top:20px}
+.soc a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);background:var(--card);color:var(--txt);transition:transform .3s,background .3s,color .3s,border-color .3s}
+.soc a:hover{transform:translateY(-3px);background:#0a66c2;border-color:#0a66c2;color:#fff}
+.soc svg{width:19px;height:19px}
