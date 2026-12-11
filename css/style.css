@@ -406,3 +406,4 @@ html,body{overscroll-behavior-y:none}
 .touch .frame img{height:100%}
 @media(max-width:960px){.card,.btn,form,.dash,.ex-pn,.hdr:before{backdrop-filter:none!important}.hdr:before{background:color-mix(in srgb,var(--bg) 94%,transparent)}[data-theme=light] .hdr:before{background:rgba(255,255,255,.96)}}
 .ed-code,.ex-tabs,.hs-track{touch-action:pan-x pan-y}
+.founder .lead{margin:18px auto 28px}.founder .cta{justify-content:center}.founder-r{font-weight:700;color:var(--p2);margin-top:12px;letter-spacing:.04em}.founder{scroll-margin-top:60px}
